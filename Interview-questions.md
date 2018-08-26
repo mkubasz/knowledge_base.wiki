@@ -9,7 +9,7 @@ _Interface Segregation Principle_
 Interfejs posiada niezbędne metody, które są w pełni użyteczne przy implementacji ich w klasie.  
 _Dependency Inversion Principle_  
 Typ bazowy nie powinien rozwiązywać konkretnego problemu. Typ bazowy nie powinien być zależny od typów niskopoziomowych.  
-**Dry**
+**Dry**  
 Don’t repeat yourself - autmotatyzuj każdą czynnośc, które się powtarzają, w kodzie staraj się tworzyć moduły, które unikną powtarzalności kodu.  
 **KISS**  
 keep it simple,stupid - rób jak najprościej, żeby działało. Bez komplikacji.  
@@ -19,6 +19,8 @@ keep it simple,stupid - rób jak najprościej, żeby działało. Bez komplikacji
 
 **Wzorce projektowe**  
 Singleton - często nazywany anty-patternem. Oznacza stworzenie klasy, która może mieć tylko jedną instancję.  
+Builder-  
+Dekorator-  
 **Wzorce architektoniczne**  
 MVC - Model View Controller - nie stosować przy mobilnych :P najgorzej się testuje.  
 MVP - Model View Presenter - Presenter to jeden widok.  
