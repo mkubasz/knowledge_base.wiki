@@ -8,7 +8,7 @@ Najlepiej oddaje przykład wzorzec strategia. Czyli kilka klas ze wspólną czę
 _Interface Segregation Principle_  
 Interfejs posiada niezbędne metody, które są w pełni użyteczne przy implementacji ich w klasie.  
 _Dependency Inversion Principle_  
-Typ bazowy nie powinien rozwiązywać konkretnego problemu. Typ bazowy nie powinien być zależny od typów niskopoziomowych.
+Typ bazowy nie powinien rozwiązywać konkretnego problemu. Typ bazowy nie powinien być zależny od typów niskopoziomowych.  
 **Dry**
 Don’t repeat yourself - autmotatyzuj każdą czynnośc, które się powtarzają, w kodzie staraj się tworzyć moduły, które unikną powtarzalności kodu.  
 **KISS**  
