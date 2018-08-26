@@ -26,22 +26,22 @@ MVC - Model View Controller - nie stosować przy mobilnych :P najgorzej się tes
 MVP - Model View Presenter - Presenter to jeden widok.  
 MVVM - Model View ViewModel + Coordinator - najlepsze połączenie.
 Jeden ViewModel to moduł w widoku. Coordinator odopowiada za cały widok. ViewModel to najczęściej stream na obiekt.  
-MVI - Model View Intent - podobny do mvvm
-DI - dependency injection - Dagger2, Koin
-Reactive Programming - RxJava, RxAndroid
-sposoby przechowywania danych - shared preferences
-Retrofit - zapytania http
-SQLite - wbudowana baza danych w androida
-Room - persistence layer - odpowiada za obudowanie zapisywania danych i ich manipulowaniem
-Picasso/Glide - image services and caching
-DSL - Domain Specific Language - sposób zarządzania obiektami przez bloki...
-Coroutines - Programowanie ansychroniczne
-Service
-Service foreground and background
-Anko jest fajne i nie jest xmlem :D
-SQL - joiny, relacje….
-Recyclerview - animacje
-Run, let -> it
-Let, also -> this
-Apply, with -> this argument
-When -> pattern matching
+MVI - Model View Intent - podobny do mvvm  
+DI - dependency injection - Dagger2, Koin  
+Reactive Programming - RxJava, RxAndroid  
+sposoby przechowywania danych - shared preferences  
+Retrofit - zapytania http  
+SQLite - wbudowana baza danych w androida  
+Room - persistence layer - odpowiada za obudowanie zapisywania danych i ich manipulowaniem  
+Picasso/Glide - image services and caching  
+DSL - Domain Specific Language - sposób zarządzania obiektami przez bloki...  
+Coroutines - Programowanie ansychroniczne  
+Service  
+Service foreground and background  
+Anko jest fajne i nie jest xmlem :D  
+SQL - joiny, relacje….  
+Recyclerview - animacje  
+Run, let -> it  
+Let, also -> this  
+Apply, with -> this argument  
+When -> pattern matching  
