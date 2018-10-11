@@ -20,7 +20,9 @@ keep it simple,stupid - rób jak najprościej, żeby działało. Bez komplikacji
 **Wzorce projektowe**  
 Singleton - często nazywany anty-patternem. Oznacza stworzenie klasy, która może mieć tylko jedną instancję.  
 Builder-  
-Dekorator-  
+Dekorator - 
+Obserwator
+Event Emitter
 **Wzorce architektoniczne**  
 MVC - Model View Controller - nie stosować przy mobilnych :P najgorzej się testuje.  
 MVP - Model View Presenter - Presenter to jeden widok.  
