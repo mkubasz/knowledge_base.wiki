@@ -37,9 +37,12 @@ SQLite - wbudowana baza danych w androida
 Room - persistence layer - odpowiada za obudowanie zapisywania danych i ich manipulowaniem  
 Picasso/Glide - image services and caching  
 DSL - Domain Specific Language - sposób zarządzania obiektami przez bloki...  
-Coroutines - Programowanie ansychroniczne  
-Service  
-Service foreground and background  
+Coroutines - Programowanie ansychroniczne
+Activity może istnieć bez layouta.
+
+Service - dla krótkich tasków, bez UI. Jeśli potrzeba długich tasków trzeba użyć threads.  
+IntentService - dla tasków długotrwałych bez komunikacji z MainThread. Jeśli trzeba się skomunikować to przy użyciu broadcast lub Main Thread handlera.  
+Service foreground and background
 Anko jest fajne i nie jest xmlem :D  
 SQL - joiny, relacje….  
 Recyclerview - animacje  
