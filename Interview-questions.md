@@ -40,7 +40,7 @@ DSL - Domain Specific Language - sposób zarządzania obiektami przez bloki...
 Coroutines - Programowanie ansychroniczne
 Activity może istnieć bez layouta.  
 Bundle - mapowanie z kluczy do wartości Parcelable.  
-Bundle z Fragment - bundle.put() I figment.setArguments(bundle). 
+Bundle z Fragment - bundle.put() I figment.setArguments(bundle). Można odczytać do bundle przez getArguments(). 
 AsyncTask - uproszczona forma paralizmu.  
 * Metody, które implementuje onPreExecture, doInBackground(), onProgressUpdate(), onPostExecture().
   
