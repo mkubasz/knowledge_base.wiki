@@ -51,7 +51,7 @@ AsyncTask - uproszczona forma paralizmu.
 Service - dla krótkich tasków, bez UI. Jeśli potrzeba długich tasków trzeba użyć threads.  
 IntentService - dla tasków długotrwałych bez komunikacji z MainThread. Osobny thread. Jeśli trzeba się skomunikować to przy użyciu broadcast lub Main Thread handlera.  
 Service foreground and background.  
-**Wzorce architektoniczne**  
+**Kotlin**  
 
 Anko jest fajne i nie jest xmlem :D  
 SQL - joiny, relacje….  
