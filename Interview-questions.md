@@ -22,7 +22,7 @@ Singleton - często nazywany anty-patternem. Oznacza stworzenie klasy, która mo
 Builder-  
 Dekorator - 
 Obserwator
-Event Emitter
+Event Emitter  
 **Wzorce architektoniczne**  
 MVC - Model View Controller - nie stosować przy mobilnych :P najgorzej się testuje.  
 MVP - Model View Presenter - Presenter to jeden widok.  
@@ -39,6 +39,10 @@ Picasso/Glide - image services and caching
 DSL - Domain Specific Language - sposób zarządzania obiektami przez bloki...  
 Coroutines - Programowanie ansychroniczne
 Activity może istnieć bez layouta.  
+Activity lifecycle - LifecycleObserver or.  
+* onCreate() onStart() onResume()
+* onPause() onStop() -> OnResume() -> OnStart() onDestroy()   
+
 Bundle - mapowanie z kluczy do wartości Parcelable.  
 Bundle z Fragment - bundle.put() I figment.setArguments(bundle). Można odczytać do bundle przez getArguments(). 
 AsyncTask - uproszczona forma paralizmu.  
@@ -46,7 +50,7 @@ AsyncTask - uproszczona forma paralizmu.
   
 Service - dla krótkich tasków, bez UI. Jeśli potrzeba długich tasków trzeba użyć threads.  
 IntentService - dla tasków długotrwałych bez komunikacji z MainThread. Osobny thread. Jeśli trzeba się skomunikować to przy użyciu broadcast lub Main Thread handlera.  
-Service foreground and background. 
+Service foreground and background.  
 **Wzorce architektoniczne**  
 
 Anko jest fajne i nie jest xmlem :D  
