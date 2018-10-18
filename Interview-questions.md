@@ -39,6 +39,7 @@ Picasso/Glide - image services and caching
 DSL - Domain Specific Language - sposób zarządzania obiektami przez bloki...  
 Coroutines - Programowanie ansychroniczne
 Activity może istnieć bez layouta.  
+Bundle - mapowanie z kluczy do wartości Parcelable.  
 AsyncTask - uproszczona forma paralizmu.  
 * Metody, które implementuje onPreExecture, doInBackground(), onProgressUpdate(), onPostExecture().
   
